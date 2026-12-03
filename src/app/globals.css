@@ -1,0 +1,127 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Design tokens, taken from the Webflow project. Change values here only. */
+:root {
+  --background: #070707;
+  --foreground: #ffffff;
+  --surface: #101010;
+  --brand: #6c8693;
+
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+  --popover: var(--surface);
+  --popover-foreground: var(--foreground);
+  --primary: var(--foreground);
+  --primary-foreground: var(--background);
+  --secondary: var(--surface);
+  --secondary-foreground: var(--foreground);
+  --muted: var(--surface);
+  --muted-foreground: rgb(255 255 255 / 0.7);
+  --accent: var(--surface);
+  --accent-foreground: var(--foreground);
+  --destructive: #f87171;
+  --border: rgb(255 255 255 / 0.1);
+  --input: rgb(255 255 255 / 0.2);
+  --ring: var(--brand);
+  --radius: 12px;
+
+  --header-height: 4.5rem;
+}
+
+@media (min-width: 62rem) {
+  :root {
+    --header-height: 7.625rem; /* 122px */
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-brand: var(--brand);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+
+  --animate-word-in: word-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes word-in {
+    from {
+      opacity: 0;
+      translate: 0 0.5em;
+    }
+  }
+
+  /* Type scale. Visual size is independent of the HTML heading level. */
+  --text-display: clamp(2rem, 1.5rem + 1.6vw, 2.5rem);
+  --text-display--line-height: 1.22;
+  --text-display--font-weight: 300;
+  --text-title: clamp(1.75rem, 1.4rem + 1.1vw, 2.5rem);
+  --text-title--line-height: 1.28;
+  --text-title--font-weight: 200;
+  --text-feature: clamp(1.875rem, 1.2rem + 1.9vw, 2.8125rem);
+  --text-feature--line-height: 1.1;
+  --text-feature--font-weight: 300;
+  --text-subtitle: 1.5rem;
+  --text-subtitle--line-height: 1.3;
+  --text-subtitle--font-weight: 300;
+  --text-body: 1rem;
+  --text-body--line-height: 1.65;
+  --text-body--font-weight: 300;
+  --text-label: 0.9375rem;
+  --text-label--line-height: 1.4;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1.5;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-body text-foreground antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 4px;
+  }
+}
+
+/* Horizontal page padding shared by every section. */
+@utility px-gutter {
+  padding-inline: clamp(1rem, 5.7vw, 5.75rem);
+}
+
+/* Project filter transition. */
+::view-transition-group(*) {
+  animation-duration: 600ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: 450ms;
+}

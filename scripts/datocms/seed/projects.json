@@ -1,0 +1,1111 @@
+[
+  {
+    "slug": "tsrg-house",
+    "title": "TSRG House",
+    "structuralSystem": "Reinforced Concrete",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/681651354d966f26657bfcc5_tsrg-fi.jpg",
+    "materials": [
+      "Concrete"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/681651354d966f26657bfcc5_tsrg-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816513bd7a8ca4be3893cb5_tsrg-fi-cl.jpg",
+    "listingOrder": 1,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6787cc718ff5c27dceabaaea_img_3.jpg",
+    "year": "2022 / Completed",
+    "sliderOrder": 12,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "NOVOS Studio"
+      },
+      {
+        "label": "Client",
+        "value": "TSRG Energy"
+      },
+      {
+        "label": "Location",
+        "value": "Fethiye, Muğla"
+      },
+      {
+        "label": "Construction Area",
+        "value": "320 m²"
+      },
+      {
+        "label": "Status",
+        "value": "2022 / Completed"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6807a5a3bced444e4009dd08_tsrg-fi-s.png",
+    "splineScene": "https://prod.spline.design/YIzkKuumqBbjVF7a/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680a482eb5bc52b98ab7f60e_9eaaa67c409e47a478c1f46a682956eb_tsrg-fullimg.jpg"
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680e5856ff4139ac10e763ef_792300c006c858bf5fc1c037b6947fbe_Tsrg_Ren.webp"
+          },
+          {
+            "heading": "Architecture",
+            "subheading": "NOVOS Studio",
+            "paragraphs": [
+              "A two-storey house at Üzümlü, near Fethiye, on a flat 722 m² plot with a footprint of about 171 m². Storey heights are a generous 3.15 m and the building keeps a simple orthogonal plan — a discipline that pays off on a site with this level of seismic demand."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "heading": "Structural Design",
+            "subheading": "Reinforced Concrete",
+            "paragraphs": [
+              "TSRG House stands at Üzümlü, near Fethiye, on a site where the design ground motion is among the most severe anywhere in Turkey — roughly twice what a typical inland site would see. That single fact governed the whole scheme. The house is two storeys with 3.15 m floor heights, framed in reinforced concrete and stiffened by shear walls, and the roughly 920 tonnes it weighs are spread across a full raft of 12.60 × 13.60 m rather than pad footings, so the soft local soil sees a uniform pressure. The structure is deliberately simple: on a site like this, regularity does more for seismic performance than any amount of added material."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680c97bab482c67cf5b27f78_5654d80baa930616090dbe9f5054912f_tsrg-str.webp"
+          }
+        ]
+      },
+      {
+        "type": "collage",
+        "images": [
+          "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/678128d3c30e5234434e22a2_full_image.jpg",
+          "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/67850c1a0267b09b6377995d_image_2.jpg",
+          "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/67850c1abf22b78b4cdc1b9f_image_3.jpg"
+        ],
+        "text": "Using advanced analysis and modern tools, I ensure that every solution is tailored to your unique needs. From initial planning to project completion, We bring a commitment to excellence and a meticulous attention to detail that guarantees exceptional results.",
+        "reversed": false
+      }
+    ]
+  },
+  {
+    "slug": "catalhoyuk-visitor-centre",
+    "title": "Çatalhöyük Visitor Centre",
+    "structuralSystem": "Structural Timber and Steel",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68163ede9054179d6f78a51e_sps-fi.jpg",
+    "materials": [
+      "Wood",
+      "Steel"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68163ede9054179d6f78a51e_sps-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68163efcbefc3772f10f345f_sps-fi-cl.jpg",
+    "listingOrder": 3,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6802543b958b39b222f03ad3_ch-pi.jpg",
+    "year": "2023 / Completed",
+    "sliderOrder": 11,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "TEĞET"
+      },
+      {
+        "label": "Client",
+        "value": "Konya Metropolitan Municipality"
+      },
+      {
+        "label": "Collaboration",
+        "value": "ATTEC"
+      },
+      {
+        "label": "Location",
+        "value": "Çumra, Konya"
+      },
+      {
+        "label": "Construction Area",
+        "value": "6000 m²"
+      },
+      {
+        "label": "Status",
+        "value": "2023 / Completed"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/680a4503fcdf182a34223abc_ch-pimg-side.jpg",
+    "splineScene": "https://prod.spline.design/aIsco7y9Y1HrQ2RM/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/67f518aa25fcc389b62df545_cvc-fullimage.jpg"
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680d2dde5120df33e1d0cb4d_Untitled-1%202.webp"
+          },
+          {
+            "heading": "Blocks A–H",
+            "subheading": "Block A — Visitor Centre",
+            "paragraphs": [
+              "The largest building on the site and the one most visitors see. Information and shop at the entrance, a children's workshop, a first-aid room, offices and a meeting room, then five exhibition halls running from the mounds themselves through the excavation and its finds to daily life, art and belief, and a full-scale model house. The Mounds hall alone is 323 m², which sets the span the roof has to cross without intermediate support."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "subheading": "Block B — Multipurpose Hall",
+            "paragraphs": [
+              "A 260 m² hall with a 97 m² stage, for lectures, screenings and events tied to the excavation. The room is acoustically lined and floored in solid beech, and it is the one space on the site where the structure has to stay clear of the volume entirely — no columns in the hall, and a roof that spans it in one."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/681700b4173ad8578dbfba5a_cth-all-str.webp"
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/6817011d32c13773943f0327_cth-a-str.webp"
+          },
+          {
+            "subheading": "Block C — Café",
+            "paragraphs": [
+              "The smallest of the public blocks: an 87 m² café with a 23 m² kitchen behind it, sitting between the visitor centre and the excavation house. Its size let it take the simplest structure on the site."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "subheading": "Block D — Laboratories and Refectory",
+            "paragraphs": [
+              "The working heart of the excavation house, roughly 1,330 m² on a variable plan: seven laboratories, offices, a library, and the refectory with its kitchen, dishwashing and stores. The block sits on a reinforced concrete strip foundation carrying a steel composite ground slab, with the timber superstructure above connected so that it transfers no moment down into that slab or the foundation. Separating the systems keeps the timber frame in pure axial and bending action and keeps the foundation design independent of what happens above it."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/68170176185710dad440075c_cth-b-str.webp"
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/68170180ce49b69b94f3d694_cth-c-str.webp"
+          },
+          {
+            "subheading": "Block E — Accommodation",
+            "paragraphs": [
+              "Where the excavation team lives during the season: a run of bedrooms at about 19 m² each, every one with its own bathroom and entrance lobby, plus a laundry and a 92 m² common room. The repetition is the point structurally — one cell, resolved once in glulam, then repeated along the block."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "subheading": "Block F — Stores and Plant",
+            "paragraphs": [
+              "Five excavation stores of around 59 m² each, a material store, and the boiler room at 59 m². Unglamorous, but the stores hold the finds, so the loading is heavier and the environment tighter than anywhere else on the site. Blocks D, E and F were built as the second phase together, using some 384 m³ of glulam, 249 tonnes of structural steel and 3,170 m² of composite decking."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/681701886afe7b569c891ab9_cth-d-str.webp"
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/68170192e56236e59cce9247_cth-e-str.webp"
+          },
+          {
+            "subheading": "Block G — Water Tank 1",
+            "paragraphs": [
+              "A buried reinforced concrete water tank serving the site, reached through an access hatch at ground level. A liquid-retaining structure is a different design problem from a building: crack width governs rather than strength, because the wall has to stay watertight long before it comes anywhere near its capacity."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "subheading": "Block H — Water Tank 2",
+            "paragraphs": [
+              "The second buried tank, designed on the same principles as the first. Between them they give the site the storage it needs to run through a dig season on a plain with no mains supply to fall back on."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/6817019700128582f2566b8f_cth-f-str.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "yalova-houses",
+    "title": "Yalova Houses",
+    "structuralSystem": "Reinforced Concrete",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68163c6f69618caad4cec33c_yh-fi.jpg",
+    "materials": [
+      "Concrete"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68163c6f69618caad4cec33c_yh-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68163ce021679bcf160fcf82_yh-fi-cl.jpg",
+    "listingOrder": 5,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6802c90e43d6957aaf9e09d1_yh-pi.jpg",
+    "year": "2021 / Completed",
+    "sliderOrder": 10,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "Tamirhane"
+      },
+      {
+        "label": "Client",
+        "value": "Elif İnce"
+      },
+      {
+        "label": "Location",
+        "value": "Çiflikköy, Yalova"
+      },
+      {
+        "label": "Construction Area",
+        "value": "390 m²"
+      },
+      {
+        "label": "Status",
+        "value": "2021 / Completed"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/680a4cc284e2a2df3a2cb1a1_yh-pimg-side-cl.jpg",
+    "splineScene": "https://prod.spline.design/YIzkKuumqBbjVF7a/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680a4d065745898254ba86ed_yh-fullimg-2.jpg"
+      },
+      {
+        "type": "collage",
+        "images": [
+          "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680a5007007676cb45619410_6fa32c4882d9c81854cff5c7777c739c_yh-clg-h.jpg",
+          "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680a505c3b378088d8c3a8eb_f815a854b1fadf9f7f4b69d65bd5d751_yh-clg-s.png",
+          "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680a5178c574570b0bc4e443_yh-clg-v.jpg"
+        ],
+        "text": "Using advanced analysis and modern tools, I ensure that every solution is tailored to your unique needs. From initial planning to project completion, We bring a commitment to excellence and a meticulous attention to detail that guarantees exceptional results.",
+        "reversed": false
+      }
+    ]
+  },
+  {
+    "slug": "sille-primary-school",
+    "title": "Sille Primary School",
+    "structuralSystem": "Structural Timber and Reinforced Concrete",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816382776dcfaff495f8f55_sps-fi.jpg",
+    "materials": [
+      "Concrete",
+      "Wood"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816382776dcfaff495f8f55_sps-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/681638629054179d6f74c986_sps-fi-cl.jpg",
+    "listingOrder": 7,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6803a920583a3fb53c280bd7_sps-pi.jpg",
+    "year": "2023 / Completed",
+    "sliderOrder": 9,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "TEĞET"
+      },
+      {
+        "label": "Client",
+        "value": "Selçuklu Municipality"
+      },
+      {
+        "label": "Location",
+        "value": "Selçuklu, Konya"
+      },
+      {
+        "label": "Construction Area",
+        "value": "1730 m²"
+      },
+      {
+        "label": "Status",
+        "value": "2023 / Completed"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816382776dcfaff495f8f55_sps-fi.jpg",
+    "splineScene": "https://prod.spline.design/aIsco7y9Y1HrQ2RM/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/67f7beaf913e9f1dd28291b1_sps-fullimage-bw.jpg"
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "heading": "Architecture",
+            "subheading": "TEĞET",
+            "paragraphs": [
+              "A primary school built inside a historic stone han in Sille, restored and extended with new concrete and timber. The programme is packed into two levels around a courtyard and garden: classrooms, a library, a laboratory, visual arts and music workshops, a gymnasium, a canteen and a prayer room below; administration, a multipurpose hall and a kindergarten above. The stone fabric stays visible throughout."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/6810e395eaea035f7c26792c_d3d6a0604db43e973660ac4d5c6e282d_sps-ren%201.webp"
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/6810e8bd766934e34ca8c497_sps-str2.webp"
+          },
+          {
+            "paragraphs": [
+              "Sille Primary School occupies a historic stone han, restored and extended with new concrete and timber construction. Below ground the structure is reinforced concrete, retaining the site down to −4.60 and carrying the loads from above. The school itself is a timber platform frame — bottom rails, studs and header beams at each level — with 140×320 mm glulam floor beams spanning onto them and 60 mm laminated decking over. Working inside and against a masonry structure of 300 mm stone walls meant every new element had to be placed around what was already standing. The building holds classrooms, a library, art and music workshops, a laboratory and a gymnasium."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sille-square-and-underground-garage",
+    "title": "Sille Square and Underground Garage",
+    "structuralSystem": "Reinforced Concrete",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816482309df4d5e6666fe89_ssq-fi.jpg",
+    "materials": [
+      "Concrete"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816482309df4d5e6666fe89_ssq-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68164827123109e01e6ef51c_ssq-fi-cl.jpg",
+    "listingOrder": 12,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6803abf85d447db98268dc81_sug-pi.jpg",
+    "year": "2023 / Construction",
+    "sliderOrder": 8,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "TEĞET"
+      },
+      {
+        "label": "Client",
+        "value": "Selçuklu Municipality"
+      },
+      {
+        "label": "Location",
+        "value": "Selçuklu, Konya"
+      },
+      {
+        "label": "Construction Area",
+        "value": "12500 m²"
+      },
+      {
+        "label": "Status",
+        "value": "2023 / Construction"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/680a3db25088cf9a220b6e84_ss-pimg-side.jpg",
+    "splineScene": "https://prod.spline.design/YIzkKuumqBbjVF7a/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680a3e4e13f9884bead4cbe9_993f521e8e840ef8840f54b1c820d34a_ss-fimg.jpg"
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/6804398ca569f0da89232115_sm-ren-arc.png"
+          },
+          {
+            "heading": "Architecture",
+            "subheading": "TEĞET",
+            "paragraphs": [
+              "A public square in Sille rebuilt over the parking it needs: an underground garage below, a group of mixed-use buildings around it, and the square itself on top, across roughly 12,500 m². The move is to take the cars out of the square rather than off it — the surface goes back to being walkable."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "paragraphs": [
+              "The Sille project puts a public square back over a car park: an underground garage, a group of mixed-use buildings, and the square that ties them together, across some 12,500 m². Each block is framed in reinforced concrete with shear walls taking the lateral load. The governing condition is that a car park and an occupied public surface want different things from the same structure — long clear spans and a regular column grid below, a usable and well-drained landscape above — and the two had to be reconciled within one frame rather than traded off against each other."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680bdff202f691503dede6d1_beff95d88d7280d68d9c8c490afe76e4_ssq-str.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hotel-sille",
+    "title": "Hotel Sille",
+    "structuralSystem": "Reinforced Concrete and Steel",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/681644b8e9080f73e7bf61b6_hs-fi.jpg",
+    "materials": [
+      "Concrete",
+      "Steel"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/681644b8e9080f73e7bf61b6_hs-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/681644efcda64534a00b6795_hs-fi-cl.jpg",
+    "listingOrder": 4,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68025ec2aa02770cdf43c08b_hs-pi.jpg",
+    "year": "2015 / Ongoing",
+    "sliderOrder": 7,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "TEĞET"
+      },
+      {
+        "label": "Client",
+        "value": "Selçuklu Municipality"
+      },
+      {
+        "label": "Location",
+        "value": "Selçuklu, Konya"
+      },
+      {
+        "label": "Construction Area",
+        "value": "2600 m²"
+      },
+      {
+        "label": "Status",
+        "value": "2015 / Ongoing"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/680a7c7da0059bdb74beb9cc_hs-pimg-side.jpg",
+    "splineScene": "https://prod.spline.design/YIzkKuumqBbjVF7a/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680a7b9b40f55c84243783ee_hs-fullimg2.jpg"
+      },
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/67f53aace312221eaa0ef255_hs-fullimage.jpg"
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/6804f7a881e83f801af4fb66_hs-ren-arc.png"
+          },
+          {
+            "heading": "Two Buildings",
+            "subheading": "Boutique Hotel — Architecture",
+            "paragraphs": [
+              "The hotel sits against the slope in Sille, with part of its rear elevation held back by the ground behind it. Balconies and sections of the eaves reach out from the masonry as lighter, separate elements, and the building is long enough that it is divided in two by a movement joint rather than forced to behave as one mass."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "subheading": "Boutique Hotel — Structural Design",
+            "paragraphs": [
+              "A reinforced concrete frame braced by core and shear walls, with slabs designed to act as rigid diaphragms. The rear elevation is retained by walls that work as part of the building rather than as separate retaining structures, which loads the lateral stiffness onto one side of the plan; further walls on the front face balance it and keep the torsional irregularity in check. The balconies and parts of the roof are steel, chosen so they read as thin against the concrete. The foundation is a raft, and the movement joint width was verified by calculation rather than assumed."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680d4afd8c2aa908a31f65f6_20fa0156d727327c7c24b06f21e510bb_sbo-str.png"
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680d4fd1c5f382c83fd359dd_f6a86d14d4861300ebf2a8177c0f3005_skm-str.png"
+          },
+          {
+            "subheading": "Culture Centre — Architecture",
+            "paragraphs": [
+              "The culture centre carries the public rooms, including a hall that spans 10.40 m clear. Both its rear and west elevations run below ground where the slope rises behind them, so the building is entered from the high side and opens out on the low one, with a pergola extending the ground floor into the open air."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "subheading": "Culture Centre — Structural Design",
+            "paragraphs": [
+              "A reinforced concrete frame supported by shear walls, on a raft foundation. Typical spans run 4 to 7.5 m with 200 to 300 mm two-way slabs, thickening to 350 mm in the zones where services ruled out downstand beams. The single 10.40 m span is carried on solid steel beams, which came out more economical than taking it in concrete. As on the hotel, the retained rear and west walls concentrate stiffness on one side, and walls added on the opposite faces balance it. The pergola is a steel frame anchored back into the concrete."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680d554f34808eee316dd0fc_2d42ea215dd2f486484b39ad26607520_sek-str.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cokertme-house",
+    "title": "Çökertme House",
+    "structuralSystem": "Structural Timber (CLT and GLT)",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/681630a838555a118ef573ec_ch-fi.jpg",
+    "materials": [
+      "Wood"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/681630a838555a118ef573ec_ch-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68163fe6af04de1aaefbe1d6_ck-fi-cl.jpg",
+    "listingOrder": 8,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/680236beb51876572d50c46f_ch-pi.jpg",
+    "year": "2024 / Completed",
+    "sliderOrder": 6,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "Mehmet Kütükçüoğlu, Leman Ecem Tulunay"
+      },
+      {
+        "label": "Client",
+        "value": "Mathias Müller Senti"
+      },
+      {
+        "label": "Location",
+        "value": "Milas, Muğla"
+      },
+      {
+        "label": "Construction Area",
+        "value": "Residential"
+      },
+      {
+        "label": "Status",
+        "value": "2024 / Completed"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6807a358d7a46fe8cdefee71_ch-fi-s.jpg",
+    "splineScene": "https://prod.spline.design/aIsco7y9Y1HrQ2RM/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680f6cdb01fe81d8f1a02c4c_ch-fullimg-2-cl.webp"
+      },
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680f6b880dd1a62f994892f7_695c8bb4c362bcabd3490fddb73a507f_ch-fullimg_cl.webp"
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680b0885002e4008a0898251_e6f369ae16653a4952cd81c935e15b9e_ckh-render-cl.webp"
+          },
+          {
+            "heading": "Architecture",
+            "subheading": "Mehmet Kütükçüoğlu, Leman Ecem Tulunay",
+            "paragraphs": [
+              "An addition to an existing house above the Gulf of Gökova, on the Bodrum peninsula. The brief was modest in size and specific in method: extend the house in prefabricated timber, with the new volume cut and finished off site and assembled in place. The pitched roof sits at 16.5 degrees with 350 mm eaves, and the existing roof came off to receive it."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "paragraphs": [
+              "Çökertme House is an addition to an existing building on the Gulf of Gökova, built entirely in engineered timber. The primary frame is GL24h glulam — 80×200 mm ridge purlin and shoulder members, 80×160 mm rafters — while three-layer cross-laminated timber forms both the load-bearing walls and the roof plane. Panel geometry set the structural grid: rafters sit at 610 mm centres, exactly half the 1220 mm standard CLT panel width, so panels land on axes without cutting waste. The existing roof was removed and the new timber structure erected in its place. Because every element was cut and finished in the factory, the entire frame went up within a single six-week programme."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680b592c6c76c7668f91eb92_7019ea34ba90487ee02081d6255f77bc_ck-ren-str.webp"
+          }
+        ]
+      },
+      {
+        "type": "collage",
+        "images": [
+          "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680f7cfabe25fc92fb76f1e4_42fc8ccfec1caf96c89071506046e0c3_ckh-clg-1-h.png",
+          "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680f7e4a3323f96c5b0e71f5_2b3becca0c0ae4ec601ceb0160cbef3c_ckh-clg-1-s.webp",
+          "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680f837f36634a55500e9a28_b758dd9d7f689aae800769499fbc0cc5_ckh-clg-1-v.webp"
+        ],
+        "text": "Using advanced analysis and modern tools, I ensure that every solution is tailored to your unique needs. From initial planning to project completion, We bring a commitment to excellence and a meticulous attention to detail that guarantees exceptional results.",
+        "reversed": false
+      },
+      {
+        "type": "collage",
+        "images": [
+          "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/678128d3c30e5234434e22a2_full_image.jpg",
+          "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/67850c1a0267b09b6377995d_image_2.jpg",
+          "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/67850c1abf22b78b4cdc1b9f_image_3.jpg"
+        ],
+        "text": "Using advanced analysis and modern tools, I ensure that every solution is tailored to your unique needs. From initial planning to project completion, We bring a commitment to excellence and a meticulous attention to detail that guarantees exceptional results.",
+        "reversed": true
+      },
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680f6cdb01fe81d8f1a02c4c_ch-fullimg-2-cl.webp"
+      }
+    ]
+  },
+  {
+    "slug": "k-house",
+    "title": "K House",
+    "structuralSystem": "Reinforced Concrete",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68164a142a7e06d84116c04c_kh-fi.jpg",
+    "materials": [
+      "Concrete"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68164a142a7e06d84116c04c_kh-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68164a1996c820f30ac475ae_kh-fi-cl.jpg",
+    "listingOrder": 11,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6803a9927d027d9b409cfc60_kh-pi.jpg",
+    "year": "2021 / Completed",
+    "sliderOrder": 5,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "TEĞET"
+      },
+      {
+        "label": "Client",
+        "value": "Kutan Family"
+      },
+      {
+        "label": "Location",
+        "value": "Ayvalık, Balıkesir"
+      },
+      {
+        "label": "Construction Area",
+        "value": "1100 m²"
+      },
+      {
+        "label": "Status",
+        "value": "2021 / Completed"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6807a923de3ff519aa4f2035_khouse-fi-s.png",
+    "splineScene": "https://prod.spline.design/YIzkKuumqBbjVF7a/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/67f52dab40171952a7a53e9b_kh-fullimage.jpg"
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680df0a311ae712d28338448_dd096b4833e342766d45d0f793e07a6c_khouse-ren.webp"
+          },
+          {
+            "heading": "Architecture",
+            "subheading": "TEĞET",
+            "paragraphs": [
+              "A house at Kerem Köy, Gömeç, near Ayvalık, kept to a single storey and split into separate volumes rather than one mass. The main house sits under a flat roof at +6.56 with an uninterrupted ceiling, a lower block at +4.36 holds the secondary rooms, and the pool with its plant rooms is buried two levels down so it reads as landscape rather than building."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "paragraphs": [
+              "K House is not one structure but three, each framed for what it does rather than forced into a common system. The main house is single storey, roof at +6.56, built as a flat concrete slab supported on shear walls — no downstand beams, so the ceiling stays clean the full depth of the plan. The second block is lower, roof at +4.36, and works as a straightforward concrete frame. The pool and its plant rooms sit two levels below ground in a concrete frame braced by shear walls, where the governing loads are water and retained earth rather than anything from above."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680df47876983715105be608_475f46db5cca42c5c39927fe9dfb9726_khouse-str.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ibb-elders-centre-and-animal-hospital",
+    "title": "IBB Elders Centre And Animal Hospital",
+    "structuralSystem": "Reinforced Concrete",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68164e1c20e197dfdc65c8ca_ibb-fi.jpg",
+    "materials": [
+      "Concrete"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68164e1c20e197dfdc65c8ca_ibb-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68164e27173ad8578d6e507c_ibb-fi-cl.jpg",
+    "listingOrder": 6,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68025f67d3e80ba1ff10e24f_ibb_pi.jpg",
+    "year": "2021 / Construction",
+    "sliderOrder": 4,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "POST"
+      },
+      {
+        "label": "Client",
+        "value": "İstanbul Metropolitan Municipality"
+      },
+      {
+        "label": "Location",
+        "value": "Kadıköy, İstanbul"
+      },
+      {
+        "label": "Construction Area",
+        "value": "3950 m²"
+      },
+      {
+        "label": "Status",
+        "value": "2021 / Construction"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68164e1c20e197dfdc65c8ca_ibb-fi.jpg",
+    "splineScene": "https://prod.spline.design/YIzkKuumqBbjVF7a/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/68055052ecf98c9894dcb86c_ibb-fullim.png"
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680d4012d79e341aa564f253_dbad39434babcd74a75b0b653da5a6dc_ibb-yak-str.png"
+          },
+          {
+            "heading": "Architecture",
+            "subheading": "POST",
+            "paragraphs": [
+              "Two buildings on one site at Hasanpaşa, Kadıköy, for the city. The Yaş Alanlar Kulübü is a social centre for older residents — workshops, a dining hall, a cafeteria, study and reading rooms — over a basement and three floors, 12.45 m tall with generous 4.15 m storey heights. Beside it, the animal hospital serves the district's veterinary service."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "heading": "Structural Design",
+            "subheading": "Reinforced Concrete",
+            "paragraphs": [
+              "The Hasanpaşa site carries two buildings — a social centre for older residents and an animal hospital — and the ground could not carry either the straightforward way. Investigation showed bearing pressures under the raft exceeding what the soil profile could safely take, so the raft was underpinned with piles acting as ground improvement: the foundation stays a raft in behaviour, but the piles carry the excess down to competent ground. The excavation itself needed a temporary bored-pile retaining system, 450 mm in diameter, monitored with inclinometers as the dig went down. Above ground both buildings are conventional cast-in-place concrete frames with core shear walls taking lateral load, modelled throughout in Revit."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680fdf2972da84456dbbb0df_ibb-hh-str.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kilistra-visitor-center",
+    "title": "Kilistra Visitor Centre",
+    "structuralSystem": "Structural Timber and Reinforced Concrete",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816421ad5fc91b82e8c1129_kil-fi.jpg",
+    "materials": [
+      "Wood",
+      "Concrete"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816421ad5fc91b82e8c1129_kil-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816421fda9e7d282a4283d6_kil-fi-cl.jpg",
+    "listingOrder": 9,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6803a6040a52f49fd5f4e029_kls-pi.jpg",
+    "year": "2018 / Ongoing",
+    "sliderOrder": 3,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "TEĞET"
+      },
+      {
+        "label": "Client",
+        "value": "Konya Metropolitan Municipality"
+      },
+      {
+        "label": "Location",
+        "value": "Meram, Konya"
+      },
+      {
+        "label": "Construction Area",
+        "value": "1800 m²"
+      },
+      {
+        "label": "Status",
+        "value": "2018 / Ongoing"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816421ad5fc91b82e8c1129_kil-fi.jpg",
+    "splineScene": "https://prod.spline.design/YIzkKuumqBbjVF7a/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/67f539503284b3e9eb2e1752_klst-fullimage.jpg"
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680534f4b22d1ca52931262f_kls-ren-cl%201.png"
+          },
+          {
+            "heading": "Architecture",
+            "subheading": "TEĞET",
+            "paragraphs": [
+              "Kilistra is a village of dwellings carved into rock in a valley near Meram. Rather than build new, the project takes the existing village headman's building — already the settlement's gathering and event space — and renews it as the visitor centre, holding entrance and information, exhibition areas, a retail unit, staff areas and a seminar room. Workshops and outbuildings around it were cleared to open the building to the square and car park, raising its capacity for larger events while keeping its role for the village."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "paragraphs": [
+              "Kilistra is a village of rock-carved dwellings in a Konya valley, and the visitor centre had to sit in that landscape without competing with it. The building runs two structural systems in one envelope: exposed reinforced concrete at the base and below ground, and a glulam timber frame above, using roughly 87 m³ of factory-produced laminated timber tied together with 48 M30 rods. The two systems resist lateral load in different ways and by different amounts, so the analysis had to treat them as one structure while respecting each system's own behaviour. Beyond the building, the scope covered a timber walkway, a viewing balcony, and retaining structures of varying height across the site."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680c87c320425b7f0d5a155e_2e82e1fedd8d9a1c147a5dca9a88b45d_kls-str.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "selcuk-youth-centre",
+    "title": "Selçuk Youth Centre",
+    "structuralSystem": "Reinforced Concrete and Steel",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68163a17d7a8ca4be37c2564_syc-fi.jpg",
+    "materials": [
+      "Concrete",
+      "Steel"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68163a17d7a8ca4be37c2564_syc-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68163a4be9080f73e7b9b32b_syc-fi-cl.jpg",
+    "listingOrder": 10,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68019d04a4ca0c3911409a35_sgm-pi-f.png",
+    "year": "2016 / Ongoing",
+    "sliderOrder": 2,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "MVDY Architects"
+      },
+      {
+        "label": "Client",
+        "value": "İzmir Metropolitan Municipality"
+      },
+      {
+        "label": "Location",
+        "value": "Selçuk, İzmir"
+      },
+      {
+        "label": "Construction Area",
+        "value": "6500 m²"
+      },
+      {
+        "label": "Status",
+        "value": "2016 / Ongoing"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/68163a17d7a8ca4be37c2564_syc-fi.jpg",
+    "splineScene": "https://prod.spline.design/YIzkKuumqBbjVF7a/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/68055680eab9bf4963fb5932_skm-fullimg-usd.png"
+      },
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/6805585e3494ae7eba4fd6f6_skm-fullimg2-usd.png"
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/68010bfed0fefc3b961b1df1_skm-rend.png"
+          },
+          {
+            "heading": "Architecture",
+            "subheading": "MVDY Architects",
+            "paragraphs": [
+              "A centre for performance and the arts in Selçuk, gathering a theatre with stage, auditorium and foyer, two cinemas, workshops for visual and audio arts, food and drink, storage and an underground car park. The building runs 104 m long and 47.5 m wide but stays low, at 11.65 m to its highest point, so its bulk is spread horizontally rather than stacked."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "paragraphs": [
+              "Selçuk Youth Centre gathers a theatre, two cinemas, art and sound workshops, cafés and an underground car park into one building 104 m long and 47.5 m wide. Turkish practice would normally call for an expansion joint every 40 m; the architecture wanted none. Rather than cut the building, we analysed temperature and long-term shrinkage and creep effects directly and sized the elements for them. The frame is reinforced concrete on an 8 m grid, tightening to 4 m where needed, with 400×600 mm beams, 300 mm walls and 400×400 mm columns. The upper foyer, part of the balcony and the roof are steel — trusses, braces and 150 mm composite slabs — where the spans grew too long for concrete. The raft is 600 mm, stepped into two levels to follow the site."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/6802e51665ab0af8103828b6_dc1d0632feb4a3b91f8de840e4f00217_skm-blk%201.png"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sobe-centre-extension",
+    "title": "SOBE Centre Extension",
+    "structuralSystem": "Reinforced Concrete and Steel",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/681650a49a37f0d3f502947d_sobe-fi.jpg",
+    "materials": [
+      "Concrete",
+      "Steel"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/681650a49a37f0d3f502947d_sobe-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/681650ae21679bcf161aedac_sobe-fi-cl.jpg",
+    "listingOrder": 0,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6803a58f321b2ce8668476ae_sobe-pi.jpg",
+    "year": "2021 / Ongoing",
+    "sliderOrder": 1,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "TEĞET"
+      },
+      {
+        "label": "Client",
+        "value": "Konya Metropolitan Municipality"
+      },
+      {
+        "label": "Location",
+        "value": "Selçuklu, Konya"
+      },
+      {
+        "label": "Construction Area",
+        "value": "4490 m²"
+      },
+      {
+        "label": "Status",
+        "value": "2021 / Ongoing"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/680f6660b28b90e4faedf9e4_sobe-fullimg-side.png",
+    "splineScene": "https://prod.spline.design/YIzkKuumqBbjVF7a/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/6805540835ad71863b13d1ec_94d054359038f462e46c888116f621e3_sobe-fullimg.png"
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680b98e2f286f4c7c56056fe_3a6f47f6424c9a5368efafbff176206c_se-ren.webp"
+          },
+          {
+            "heading": "Architecture",
+            "subheading": "TEĞET",
+            "paragraphs": [
+              "The second phase of the Selçuklu education and workshop facility for autistic individuals, at Yazır Mahallesi. The extension is a group of low single- and two-storey blocks, most with roofs at +4.00 — an administration building, a research building, and teaching and workshop spaces. Keeping the buildings low and separate suits both the users and a site that stays in operation while the second phase is built."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "paragraphs": [
+              "The SOBE extension is the second phase of Selçuklu's education and workshop facility for autistic individuals, built across several low blocks in reinforced concrete with steel where the spans demand it — most visibly in the rooflight structure over the new volume. The two materials were modelled and designed in parallel, concrete and steel each in its own analysis environment, with the steel connections checked individually rather than assumed. Building alongside a facility that stays in use shaped the sequencing as much as the structure: the new work had to reach its own ground without disturbing what was already standing and occupied."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680bf50c9d782063ac406cc8_047c5d5ba421da152a342394ec1f1a4e_sobe-str.webp"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "eflatunpinar-visitor-centre",
+    "title": "Eflatunpınar Visitor Centre",
+    "structuralSystem": "Reinforced Concrete",
+    "featuredImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816331fd512810850857f06_ep-fi.jpg",
+    "materials": [
+      "Concrete"
+    ],
+    "thumbnail": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816331fd512810850857f06_ep-fi.jpg",
+    "thumbnailColor": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6816332742c5f991f302f591_ep-fi-cl.jpg",
+    "listingOrder": 2,
+    "sliderImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/6803ac7cd131189a4f8cc6e0_ep-pi.jpg",
+    "year": "2019 / Ongoing",
+    "sliderOrder": 0,
+    "facts": [
+      {
+        "label": "Architecture",
+        "value": "TEĞET"
+      },
+      {
+        "label": "Client",
+        "value": "Konya Metropolitan Municipality"
+      },
+      {
+        "label": "Location",
+        "value": "Beyşehir, Konya"
+      },
+      {
+        "label": "Construction Area",
+        "value": "190 m²"
+      },
+      {
+        "label": "Status",
+        "value": "2019 / Ongoing"
+      }
+    ],
+    "heroImage": "https://cdn.prod.website-files.com/677e4eb45fe4cde5c033880d/680a2864681962987b11d7aa_eflatun-fi-s.png",
+    "splineScene": "https://prod.spline.design/YIzkKuumqBbjVF7a/scene.splinecode",
+    "blocks": [
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/6805533ad090290d3522a0b7_ep-fullimg.png"
+      },
+      {
+        "type": "fullImage",
+        "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680560b42c11bc5a39bedf6e_2b4a4a112d128123473ce720388b21bd_ep-fullimg2.png"
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680e2c22ff3fd20da96f991b_63db1a3923dd22c73b4c7bde6359d93c_efl-ren.webp"
+          },
+          {
+            "heading": "Architecture",
+            "subheading": "TEĞET",
+            "paragraphs": [
+              "Eflatunpınar is a Hittite spring monument near Beyşehir — a carved stone basin still fed by its own source. The project is as much landscape as building: a visitor centre at Sadıkhacı, two pedestrian bridges crossing the water, and retaining works shaping the approach. Everything is left as exposed concrete, so the new work reads as a single continuous material against the carved stone it serves."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "split",
+        "columns": [
+          {
+            "paragraphs": [
+              "Eflatunpınar stands beside a Hittite water monument near Beyşehir, and the structural design followed the architecture's decision to leave every surface as exposed concrete. The scheme covers the visitor centre itself, two pedestrian bridges crossing the water, and a series of retaining structures from 300 mm to 1.3 m thick. No site-specific ground survey existed, so foundations and retaining walls were designed against deliberately conservative soil assumptions and set up to be revised once survey data arrives. Lateral loads are carried entirely by solid reinforced concrete shear walls. C35/45 concrete runs throughout — a specification driven as much by the exposed finish as by strength."
+            ]
+          },
+          {
+            "image": "https://cdn.prod.website-files.com/6773cd6c3f08400a3482e51f/680e539c36d28052631ae7e6_eba1657e06917e203cfa546c2171e20e_efl-str.webp"
+          }
+        ]
+      }
+    ]
+  }
+]
